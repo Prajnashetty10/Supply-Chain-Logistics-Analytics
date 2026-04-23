@@ -118,10 +118,6 @@ python main.py
 
 ---
 
-## 📸 Dashboard Preview
-
-*(Add screenshots here after building dashboard)*
-
 ---
 
 ## 💡 Key Insights
